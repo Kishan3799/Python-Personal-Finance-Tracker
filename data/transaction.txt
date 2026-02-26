@@ -1,0 +1,21 @@
+{"date": "2026-01-15", "type": "income", "amount": 5000, "description": "Monthly paycheck", "category": "Salary"}
+{"date": "2026-01-18", "type": "expense", "amount": 1200, "description": "Monthly rent", "category": "Rent"}
+{"date": "2026-01-22", "type": "expense", "amount": 80, "description": "Electric bill", "category": "Utilities"}
+{"date": "2026-01-25", "type": "expense", "amount": 150, "description": "Restaurant with friends", "category": "Dining"}
+{"date": "2026-02-01", "type": "income", "amount": 5000, "description": "Monthly paycheck", "category": "Salary"}
+{"date": "2026-02-03", "type": "expense", "amount": 1200, "description": "Monthly rent", "category": "Rent"}
+{"date": "2026-02-05", "type": "income", "amount": 500, "description": "Side project payment", "category": "Other"}
+{"date": "2026-02-08", "type": "expense", "amount": 400, "description": "Supermarket trip", "category": "Groceries"}
+{"date": "2026-02-10", "type": "expense", "amount": 75, "description": "Internet bill", "category": "Utilities"}
+{"date": "2026-02-12", "type": "expense", "amount": 200, "description": "New shoes", "category": "Shopping"}
+{"date": "2026-02-14", "type": "expense", "amount": 180, "description": "Valentine's dinner", "category": "Dining"}
+{"date": "2026-02-18", "type": "expense", "amount": 120, "description": "Gas and parking", "category": "Transportation"}
+{"date": "2026-02-20", "type": "expense", "amount": 60, "description": "Movie tickets", "category": "Entertainment"}
+{"date": "2026-02-25", "type": "expense", "amount": 150, "description": "Doctor visit", "category": "Healthcare"}
+{"date": "2026-03-01", "type": "income", "amount": 5000, "description": "Monthly paycheck", "category": "Salary"}
+{"date": "2026-03-05", "type": "expense", "amount": 1200, "description": "Monthly rent", "category": "Rent"}
+{"date": "2026-03-10", "type": "expense", "amount": 450, "description": "Big grocery haul", "category": "Groceries"}
+{"date": "2026-03-12", "type": "expense", "amount": 90, "description": "Utilities combo", "category": "Utilities"}
+{"date": "2026-03-15", "type": "expense", "amount": 300, "description": "Car oil change and service", "category": "Transportation"}
+{"date": "2026-03-20", "type": "expense", "amount": 250, "description": "New clothes", "category": "Shopping"}
+{"date": "2026-03-23", "type": "expense", "amount": 200, "description": "Concert tickets", "category": "Entertainment"}
